@@ -5,10 +5,7 @@
 ** day06
 */
 
-#include <stdio.h>
-#include <stdlib.h>
-
-int my_strlen(char const *str)
+int my_strlen1(char const *str)
 {
     int i = 0;
 
@@ -20,7 +17,7 @@ int my_strlen(char const *str)
 
 char * my_strcpy(char *dest, char const *src)
 {
-    int nbr = my_strlen(src);
+    int nbr = my_strlen1(src);
     int i = 0;
 
     while (i <= nbr) {
