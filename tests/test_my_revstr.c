@@ -8,7 +8,7 @@
                                                                                 
 #include <criterion/criterion.h>                                                
                                                                                 
-Test(my_strncpy, copy_five_characters_in_empty_array)                           
+Test(my_revstr, reverse)                           
 {                                                                               
     char dest[20] = "hello";                                                                                                                    
     my_revstr(dest);                                          
