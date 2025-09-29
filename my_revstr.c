@@ -7,7 +7,7 @@
 
 #include <stdio.h>
 
-int my_strlen(char const *str)
+int my_strlen8(char const *str)
 {
     int i = 0;
 
@@ -20,7 +20,7 @@ int my_strlen(char const *str)
 char *my_revstr(char *str)
 {
     char temp;
-    int nb = my_strlen(str);
+    int nb = my_strlen8(str);
     int i = 0;
 
     nb--;
