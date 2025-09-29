@@ -23,11 +23,18 @@ char *my_revstr(char *str)
     int nb = my_strlen8(str);
     int i = 0;
 
-    nb--;
-    while (nb > i) {
+    if (nb == 0){
+        return 0;
+    }
+    if (nb - 1 == 2){
         temp = str[i];
-        str[i] = str[nb];
-        str[nb] = temp;
+        str[i] = str[1];
+        str[1] = temp;
+    }
+    while (nb - 1 > i) {
+        temp = str[i];
+        str[i] = str[nb - 1];
+        str[nb - 1] = temp;
         i++;
         nb--;
     }
