@@ -24,7 +24,7 @@ char *my_revstr(char *str)
     int i = 0;
 
     if (nb == 0){
-        return NULL;
+        return str;
     }
     if (nb - 1 == 2){
         temp = str[i];
