@@ -24,7 +24,7 @@ char *my_revstr(char *str)
     int i = 0;
 
     if (nb == 0){
-        return 0;
+        return NULL;
     }
     if (nb - 1 == 2){
         temp = str[i];
@@ -39,4 +39,10 @@ char *my_revstr(char *str)
         nb--;
     }
     return str;
+}
+
+int main(int ac, char* av)
+{
+    char w1[50] = "";
+    printf(my_revstr(av[1]));
 }
