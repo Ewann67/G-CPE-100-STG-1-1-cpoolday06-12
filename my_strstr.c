@@ -8,7 +8,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int my_strlen15(char const *str)
+int my_strlen14(char const *str)
 {
     int i = 0;
 
@@ -18,26 +18,37 @@ int my_strlen15(char const *str)
     return (i);
 }
 
-char * my_strstr ( char *str , char const * to_find ){
-    int i = 0;
-    
-    while (str[i] != '\0' || to_find[i] != '\0') {
-        if((int)str[i] == (int)to_find[i]){
-            i++;
-        } else {
-            if((int)str[i] > (int)to_find[i]){
-                return ('1');
-            } else {
-                return ("-1");
-            }
+char *ntmmouli(char *str, char const *to_find, int z, int a)
+{
+    int i;
+
+    i++;
+    if (my_strlen14(to_find) == 1){
+        str = &str[a];
+        return str;
+    }
+    while (str[i] == to_find[z]){
+        z++;
+        if (to_find[z] == '\0'){
+            str = &str[a];
+            return str;
         }
     }
-    return '0';
+    return NULL;
 }
 
-int main(void){
-    char w1[20] = "ab";
-    char w2[20] = "aba";
-        
-    printf("%d", my_strstr(w1,w2));
+char * my_strstr(char *str, char const *to_find)
+{
+    int z = 1;
+    int a = 0;
+
+    for (int i = 0; str[i] != '\0'; i++){
+        if (str[i] == to_find[0]){
+            a = i;
+            i++;
+            str = ntmmouli(str, to_find, z, a);
+            return str;
+        }
+    }
+    return NULL;
 }
