@@ -40,9 +40,3 @@ char *my_revstr(char *str)
     }
     return str;
 }
-
-int main(int ac, char* av)
-{
-    char w1[50] = "";
-    printf(my_revstr(av[1]));
-}
